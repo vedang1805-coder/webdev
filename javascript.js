@@ -46,7 +46,80 @@
 // let vovel = vovels("aeiou")
 // console.log(vovel)
 
-let btn = document.querySelector(".btn");
-btn.onclick = () =>{
-    console.log("Button clicked!")
+// let btn = document.querySelector(".btn");
+// btn.onclick = () =>{
+//     console.log("Button clicked!")
+// }
+// function myfunction(something){
+//     console.log(something);
+// }
+// myfunction("hiii"+"hiiihihih");
+
+
+// const mul = (x,y)=>{
+//     multi = x*y
+//     return multi
+// }
+// let m = mul(10,20);
+// console.log(m)
+
+// const vovels = (stri)=>{
+//     let c = 0;
+//     for(let i of stri){
+//         if(i === "a" || i === "e" || i === "i" || i === "o" || i === "u"){
+//             c+=1
+//         }
+//     }
+//     return c
+// }
+// let v = vovels("apple")
+// console.log(v)
+
+// ///////map function//////
+// let nums = [4,5,6,7]
+// let newarra = nums.map((val) => {
+//     return val*val
+
+// });
+// console.log(newarra)
+let div1 = document.querySelector("#btn1");
+
+function cli(){
+    console.log("clicked");
 }
+div1.addEventListener("click",cli);
+
+
+
+
+
+
+
+// let div1 = document.querySelector("#btn1");
+
+// function cli() {
+//     console.log("clicked");
+// }
+
+// div1.addEventListener("click", cli);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
